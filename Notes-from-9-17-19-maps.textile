@@ -45,7 +45,7 @@ response.send(dailyArray)
 
 
 function Weather(dataSkyData){
-this.time = new Date(darkSkyData.time).getUTCDate();
+this.time = new Date(darkSkyData.time).toDateString();
 this.forecast = darkSkyData.summary;
 
 Create constructor function:  //location constructor 
