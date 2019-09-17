@@ -14,7 +14,7 @@ app.use (express.static('public'));   serve any files from the public folder.
 
 app.use(cors();     allows everyone to use our server.
 const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => console.log(`listening on ${PORT}`));          this is what will turn it on.
+
 
 **Make sure to insall all the stuff you need with**: npm i -S express 
 npm i -S cors
@@ -23,8 +23,13 @@ Now you can turn on the server.
 
 **Now build your routes:**
 
-app.get('/escape',(request, response)=>{
-const code = required
+app.get('/location', (request, response) =>{
+let searchQuery = request.query.data          this is how our front end and our back end communicate with each other.
+let geoData = require ('./data/geo.json');
+
+
+}
+
 
 
 
