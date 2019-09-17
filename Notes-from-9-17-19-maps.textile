@@ -27,14 +27,38 @@ app.get('/location', (request, response) =>{
 let searchQuery = request.query.data          this is how our front end and our back end communicate with each other.
 let geoData = require ('./data/geo.json');
 
+const location = new Location(searchQuery, geoData);
+response.send(location);
 
+})
+
+app.get('/weather', (request, response) =>{     created another route for weather.
+let searchQuery = request.query.data          
+let geoData = require ('./data/darksky.json');
+
+let darkSkyDataArray = darkSkyData.daily.data;
+const dailyArray = darkSkyDataArray.map(day =>{       used map for loop
+return new weather(day);
+})
+response.send(dailyArray)
 }
 
 
+function Weather(dataSkyData){
+this.time = new Date(darkSkyData.time).getUTCDate();
+this.forecast = darkSkyData.summary;
 
+Create constructor function:  //location constructor 
+function Location (searchQuery, geoData){
+this.searchQuery = searchQuery;
+this.formatted_address = geoData.results[0].formatted_address;
+this.latitude = geoData.results[0].geometry.location.lat;
+this.longitude= geoData.results[0].geometry.location.lng;
 
+}
 
+Now go back to .get and add new Location. Then follow steps again to add more routes.
 
-
+app.listen(PORT, () => console.log(`listening on ${PORT}`));          this is what will turn it on.
 
 
