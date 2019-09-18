@@ -1,0 +1,38 @@
+Learning super-agent.
+Promises: When your code promises to do something.
+resolve => OK
+fail => .catch()
+.then()
+.catch()
+
+=> Go do/get something and THEN run some code.
+=> if you fail, we will run a .catch
+
+Install superagent by adding: 
+const superagent = require('superagent');   add this in the dependencies at the top
+then in the terminal you install it (npm i -S superagent)
+
+create route using superagent:
+
+
+superagent.get(url)   dont forget to add the catch.  superagent is a library of tools to hit an api.
+.then(superagentResults ==>{
+console.log(superagentResults.body.results);  will console log what we're looking for. add .body or else you'll get a bunch of stuff
+})
+.catch(error => handleError(error, response)){         creating an error
+
+})
+
+function handleError(error, response){                 creating an error
+console.error(error);
+response.status(500).send('So sorry. Something went wrong')
+}
+
+(superagentResults.body.results[0]);       because results is an array
+Notes=>
+API = Application Programming Interface is a way to get data.
+your secret keys need to be in you .env file. This is how you do it:
+copy keys and paste them in your env file\
+then go to your routes add a variable: let url = url with `http: /${process.env.WEATHER_API_KEY}/${latitude}, ${longitude}`  dont forget its wrapped in ` `.         this is how to get the url and the key.
+
+
