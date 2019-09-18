@@ -1,0 +1,12 @@
+SQL is not a database its how we work with relational databases. 
+ 
+You can do one of four things in SQL: select, insert, update, delete.
+
+How to insert another person in a table from the example in class: you dont need to insert all the values just the ones you want to enter.
+INSERT INTO STUDENTS (name, favorite_food, favorite_drink, favorite_band) VALUES ('BINIAM', 'PIZZA', 'WATER', 'J');
+
+Postgres: shell that holds the database. Server running on our machine, has an address that we can connect to.
+
+schema.sql file that will hold our database in our project vs code. the drop database if exist test; stuff will be in this file.
+go to terminal in the project folder, you should have the schema.sql file in there.
+in the terminal type: psql -f sechma.sql which will go get that file and run it.
