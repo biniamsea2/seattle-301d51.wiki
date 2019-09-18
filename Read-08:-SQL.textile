@@ -1,0 +1,33 @@
+SQL Notes from reading:
+
+- Select: To retrieve data from a SQL database, we need to write SELECT statements, which are often colloquially refered to as queries.
+
+- Queries: A query in itself is just a statement which declares what data we are looking for, where to find it in the database, and optionally, how to transform it before it is returned.
+
+Given a table of data, the most basic query we could write would be one that selects for a couple columns (properties) of the table with all the rows (instances). => 
+SELECT column, another_column, …
+FROM mytable;
+The result of this query will be a two-dimensional set of rows and columns, effectively a copy of the table, but only with the columns that we requested.
+
+If we want to retrieve absolutely all the columns of data from a table, we can then use the asterisk (*) shorthand in place of listing all the column names individually.=>
+SELECT * 
+FROM mytable;
+
+To select the director of each movie from our table we can do a one liner like such: =>
+SELECT director FROM movies;   // director is one of the columns and movies is what our table is called.
+
+To select the title and director it's written as such:=> // 
+SELECT title, director FROM movies;     //separated by a comma.
+
+WHERE: In order to filter certain results from being returned, we need to use a WHERE clause in the query. 
+
+In addition to making the results more manageable to understand, writing clauses to constrain the set of rows returned also allows the query to run faster due to the reduction in unnecessary data being returned.
+
+Example: Find the movie with a row id of 6 =>
+SELECT * FROM movies
+WHERE id = 6;      //semicolon goes at the end.
+
+SELECT * FROM movies
+WHERE year BETWEEN 2000 AND 2010;    //will show all the movies between released between 2000 and 2010
+
+
