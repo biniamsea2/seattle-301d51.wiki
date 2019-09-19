@@ -16,3 +16,5 @@ Promise.resolve/reject: Creates a resolved promise with the result value.
 
 Promise.reject: Creates a rejected promise with error. This method is rarely used.
 
+What is functional programming?
+Functional programming is a programming paradigm — a style of building the structure and elements of computer programs — that treats computation as the evaluation of mathematical functions and avoids changing-state and mutable data.
