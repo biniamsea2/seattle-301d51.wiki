@@ -10,3 +10,49 @@ Postgres: shell that holds the database. Server running on our machine, has an a
 schema.sql file that will hold our database in our project vs code. the drop database if exist test; stuff will be in this file.
 go to terminal in the project folder, you should have the schema.sql file in there.
 in the terminal type: psql -f sechma.sql which will go get that file and run it.
+
+pg is the telephone line that connects to postgres. connects database to the server???
+in order to be a placeholder it has to have a $.
+safevalues is a way to make sure our users dont mess up our table. 
+
+1)build the express server:
+2) to install pg you would add this to the top where everything is being installed:
+const pg= require ('pg');    then go to the terminal and install it (npm i -S pg)
+
+3) now you need to connect it to the database:
+const client = new pg.Client(process.env.DATABASE_URL);     then put this into your env file=>
+DATABASE_URL=postgress://<username>:<password>@localhost:5432/name-of-database
+
+4) do your error, so under const client type =>
+client.on('error', err => console.error(err));
+
+5) connect client at the bottom. server will not run if server is not connected
+client.connect()
+.then{() =>{
+app.listen{PORT, () => console.log (`listening on ${PORT}`)}
+}}
+.catch(error =>errorHandler(error));
+6) restart nodemon
+
+7) create another route:
+app.get('/add', (request, response) =>{
+let firstName = request.query.first;
+let lastName = request.query.last;
+
+8) save info in database
+let sql = `INSERT INTO people (first_name, last_name) VALUES ($1, $2);`;
+let values = [firstName, lastName];
+client.query(sql, value)    its a promise so we need a .then and a catch
+.then(pgResults = > {
+response.status(200).json(pgResults);
+})
+.catch(error => errorHandler(error));
+})
+
+
+
+
+write a function that prints a tic tac toe board
+_ / ()
+
+
