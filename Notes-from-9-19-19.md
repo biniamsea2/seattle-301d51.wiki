@@ -15,7 +15,7 @@ let shortest = strings.reduce((answerSoFar, value)=>{
 console.log(shortest)
 
 
-Refactoring code notes:
+**Refactoring **code notes:
 1) create the file, put the stuff in there
 2) go to you main.js file, you need to require it. So, you put "const Person = require('./person);" at the top.
 3) have to make it export on the new file at the bottom "module.exports = Person;" can only do one export on each file, so if you have multiple functions you must create new files for each constructor.
