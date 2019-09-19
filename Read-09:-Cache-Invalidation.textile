@@ -1,4 +1,5 @@
 There are 5 static methods in the Promise class:
+
 Promise.all: Allows us to run multiple promises. Promise.all takes an array of promises (technically can be any iterable, but usually an array) and returns a new promise. If any of the promises is rejected, the promise returned by Promise.all immediately rejects with that error.
 
 Promise.allSettled: Promise.allSettled waits for all promises to settle. The resulting array has:
