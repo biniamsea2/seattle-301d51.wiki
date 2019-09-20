@@ -1,0 +1,1 @@
+Model View Controller...Model used with our constructor function, View used with our rendering. Controller with our routing/routes.
