@@ -11,7 +11,7 @@ schema.sql file that will hold our database in our project vs code. the drop dat
 go to terminal in the project folder, you should have the schema.sql file in there.
 in the terminal type: psql -f sechma.sql which will go get that file and run it.
 
-pg is the telephone line that connects to postgres. connects database to the server???
+pg is the telephone line that connects to postgres. connects database to the server??? connects database to server
 in order to be a placeholder it has to have a $.
 safevalues is a way to make sure our users dont mess up our table. 
 
