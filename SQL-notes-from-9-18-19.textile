@@ -38,7 +38,7 @@ app.get('/add', (request, response) =>{
 let firstName = request.query.first;
 let lastName = request.query.last;
 
-8) save info in database
+8) save info in database. client.query saves the info to the database.
 let sql = `INSERT INTO people (first_name, last_name) VALUES ($1, $2);`;
 let values = [firstName, lastName];
 client.query(sql, value)    its a promise so we need a .then and a catch
