@@ -21,16 +21,15 @@ const pg= require ('pg');    then go to the terminal and install it (npm i -S pg
 
 3) now you need to connect it to the database:
 const client = new pg.Client(process.env.DATABASE_URL);     then put this into your env file=>
-DATABASE_URL=postgress://<username>:<password>@localhost:5432/name-of-database
+DATABASE_URL=postgress://<username>:<password>@localhost:5432/name-of-database          (make sure you have the pc version)
 
 4) do your error, so under const client type =>
 client.on('error', err => console.error(err));
 
 5) connect client at the bottom. server will not run if server is not connected
-client.connect()
-.then{() =>{
-app.listen{PORT, () => console.log (`listening on ${PORT}`)}
-}}
+client.connect(() =>{               could use a .then or this method.
+app.listen{PORT, () => console.log (`listening on ${PORT}`)};
+
 .catch(error =>errorHandler(error));
 6) restart nodemon
 
