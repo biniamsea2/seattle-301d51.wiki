@@ -10,8 +10,12 @@ What can we us EJS for?
 
 The video discusses ways we can use EJS with for loops and arrays, if/else statements, partials, layouts, etc.
 
-What are the three files that are used when using ejs?
+What were the three files that were used in the video while using ejs?
 
 head.ejs
 header.ej
 footer.ejs
+
+In the video the developer also goes through the use of ejs when working on the layout of his application. He first used app.use(expressLayouts) which creates the views that go inside of the layout in his server.js.
+
+He then went into his view.ejs where he used ejs to design the layout of his application.
