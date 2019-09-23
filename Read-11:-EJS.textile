@@ -13,7 +13,9 @@ The video discusses ways we can use EJS with for loops and arrays, if/else state
 What were the three files that were used in the video while using ejs?
 
 head.ejs
+
 header.ej
+
 footer.ejs
 
 In the video the developer also goes through the use of ejs when working on the layout of his application. He first used app.use(expressLayouts) which creates the views that go inside of the layout in his server.js.
