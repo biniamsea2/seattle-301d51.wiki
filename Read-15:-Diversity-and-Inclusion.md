@@ -5,3 +5,5 @@ But things haven’t always been this way. The numbers of enrollments among men 
 
 Programming is fast becoming the most lucrative skill you can have in the modern world. According to a recent study conducted by Glassdoor, 11 of the 25 best-paying jobs are technology related, with an average earning potential of between $106,000 and $130,000 a year. And this trend is showing no signs of letting up: The Bureau of Labor Statistics projects that employment of computer and information-technology occupations will grow by 12% between 2014 and 2024, faster than the average for any other occupation.
 
+
+It's important for employers to increase diversity in the work field especially in a field where the customers are extremely diverse. By doing so the company is able to have an aerial perspective when creating new projects. Which will produce more successful products (also less errors in the development process).
